@@ -12,7 +12,7 @@ use std::sync::Mutex;
 
 pub const ID: &str = "mousetweaks";
 pub const NAME: &str = "Mouse Tweaks";
-pub const VERSION: &str = "1.2.0";
+pub const VERSION: &str = "1.3.0";
 
 pub fn russian(language: &str) -> bool {
     language.starts_with("ru")
